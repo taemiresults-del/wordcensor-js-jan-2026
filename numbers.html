@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+</html>
+
+
+<script>
+    //let array=new Array()
+    let string = 'abcd'
+    let numOne = 8
+    let numTwo = 6
+
+
+    let add = numOne + numTwo
+    let subtract = numOne - numTwo
+    let divide = numOne / numTwo
+    let multiply = numOne * numTwo
+    let raisedToPower = numOne ** numTwo //6^2
+    let modulus = numOne % numTwo //2
+
+    console.log(add, subtract, divide, multiply, raisedToPower, modulus);
+
+    // type casting
+    //first method of converting a STRING to a NUMBER is using the perseint() function
+    //second method is using the number constructor
+    //third method is using the plus sign
+
+    let stringOne = '894'
+    let newNunmber = parseInt(stringOne)
+    console.log(typeof stringOne, newNunmber, typeof (stringOne), typeof (newNunmber));
+
+    let newNunmber2 = Number(stringOne)
+    console.log(newNunmber2, typeof newNunmber2);
+
+    let newNunmber3 = +stringOne
+
+    //the math object
+    //method is a function that is used inside an oject
+    //function requires a call eg. ()
+
+    //let Math={
+
+    //}
+    //property has () without PI
+    //method has round
+
+    //Math property
+    console.log(Math.PI);
+
+    //Math method round
+    console.log(Math.round(9.5));
+
+    Math.round(9.5)
+
+    //Math method floor (to get a random number bte 0-20)
+    console.log(Math.floor(0.4))
+
+    //Math method ceil
+    console.log(Math.ceil(0.6));
+
+
+    //Math method random
+
+    console.log(Math.random());
+    //lowest-0.0 *11 =0
+    //highest-0.999 *11 =10.98
+
+    Math.floor(Math.random() * 11)
+    console.log(Math.floor(Math.random() * 11));
+
+
+    Math.random() * 11   // OR  0.9999*11
+
+
+
+
+    //gives you a random number between 0 - 0.999999
+
+    // classwork (/gives you a random number between 1 - 20)
+    Math.floor(Math.random() * 11)
+    console.log(Math.floor(Math.random() * 11));
+
+    Math.floor(Math.random() * 21)
+    console.log(Math.floor(Math.random() * 21));
+
+    //1-10
+    Math.ceil(Math.random() * 10)
+    console.log(Math.ceil(Math.random() * 10));
+
+    //2 and 5
+    Math.random() * 4 //0.002-3.99 //1+1-4+1
+    Math.ceil(Math.random() * 4) + 1
+
+
+
+    Math.random() * 4
+
+    //0.002-.999 //2-5
+    Math.floor(Math.random() * 4) + 2
+    console.log(Math.ceil(Math.random() * 4) + 1) //2-5
+
+
+</script>
